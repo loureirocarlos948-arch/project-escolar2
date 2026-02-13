@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout T3</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    width:90%;
+    margin:20px auto;
+    display:grid;
+    grid-template-rows: 80px 200px 80px 150px 80px;
+    gap:10px;
+}
+
+/* Caixa geral */
+.box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    font-weight:bold;
+    color:white;
+    border-radius:8px;
+}
+
+/* Linha 2 (2,3,4) */
+.linha1{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:10px;
+}
+
+/* Linha 4 (6,7,8,9,10) */
+.linha2{
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:10px;
+}
+
+/* Cores individuais */
+.box1{ background:#1abc9c; }
+.box2{ background:#e74c3c; }
+.box3{ background:#3498db; }
+.box4{ background:#9b59b6; }
+.box5{ background:#f39c12; }
+.box6{ background:#2ecc71; }
+.box7{ background:#34495e; }
+.box8{ background:#d35400; }
+.box9{ background:#8e44ad; }
+.box10{ background:#16a085; }
+.box11{ background:#2c3e50; }
+
+/* RESPONSIVO */
+@media(max-width:768px){
+
+    .linha1{
+        grid-template-columns:1fr;
+    }
+
+    .linha2{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box box1">1</div>
+
+    <div class="linha1">
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+    </div>
+
+    <div class="box box5">5</div>
+
+    <div class="linha2">
+        <div class="box box6">6</div>
+        <div class="box box7">7</div>
+        <div class="box box8">8</div>
+        <div class="box box9">9</div>
+        <div class="box box10">10</div>
+    </div>
+
+    <div class="box box11">11</div>
+
+</div>
+
+</body>
+</html>
